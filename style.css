@@ -1,0 +1,285 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #222;
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  font-family: Cambria, "Times New Roman", serif;
+  font-weight: normal;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.navbar {
+  background-color: #123c3a;
+  color: white;
+  padding: 15px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  font-family: Cambria, "Times New Roman", serif;
+  font-size: 26px;
+}
+
+.Asset {
+  color: #93f706;
+}
+
+.Abode {
+  color: #ffffff;
+}
+
+.navbar nav a {
+  margin-left: 25px;
+  font-weight: bold;
+}
+
+.navbar nav a:hover {
+  color: #c8963e;
+}
+
+.hero {
+  background: linear-gradient(105deg, #123c3a 40%, #2d6a62);
+  color: white;
+  padding: 80px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.hero-text {
+  flex: 1.2;
+}
+
+.hero-text h1 {
+  font-size: 52px;
+  line-height: 1.15;
+  margin-bottom: 15px;
+}
+
+.hero-text p {
+  font-size: 18px;
+  max-width: 400px;
+}
+
+.search-box {
+  flex: 1;
+  background-color: white;
+  color: #222;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.search-box h2 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  font-size: 14px;
+  margin-top: 12px;
+  margin-bottom: 4px;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 10px;
+  font-size: 15px;
+  font-family: inherit;
+  border: 1px solid #bbb;
+  border-radius: 5px;
+}
+
+button {
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  background-color: #c8963e;
+  color: #0c2927;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #d9a64d;
+}
+
+.properties {
+  padding: 60px 5%;
+}
+
+.properties h2,
+.about h2,
+.contact h2 {
+  font-size: 34px;
+  margin-bottom: 25px;
+}
+
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  overflow: hidden;
+  background-color: white;
+}
+
+.card:hover {
+  border-color: #123c3a;
+}
+
+.photo {
+  position: relative;
+  height: 220px;
+}
+
+.photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.tag {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background-color: #123c3a;
+  color: white;
+  font-size: 13px;
+  font-weight: bold;
+  padding: 3px 12px;
+  border-radius: 20px;
+}
+
+.tag.rent {
+  background-color: #c8963e;
+  color: #0c2927;
+}
+
+.details {
+  padding: 15px 20px 20px;
+}
+
+.details h3 {
+  font-size: 21px;
+}
+
+.place {
+  color: #666;
+  margin-bottom: 8px;
+}
+
+.price {
+  margin-top: 8px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #123c3a;
+}
+
+.price small {
+  font-size: 14px;
+  font-weight: normal;
+  color: #666;
+}
+
+.about {
+  background-color: #edf3f2;
+  padding: 60px 5%;
+}
+
+.about-boxes {
+  display: flex;
+  gap: 40px;
+}
+
+.about-boxes div {
+  flex: 1;
+}
+
+.about-boxes h3 {
+  font-size: 21px;
+  margin-bottom: 6px;
+}
+
+.about-boxes p {
+  color: #555;
+}
+
+.contact {
+  padding: 60px 5%;
+  display: flex;
+  gap: 50px;
+}
+
+.contact-text {
+  flex: 1;
+}
+
+.contact-text p {
+  color: #555;
+  max-width: 350px;
+}
+
+.contact-form {
+  flex: 1.2;
+}
+
+footer {
+  background-color: #0c2927;
+  color: #ccd8d7;
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+}
+
+@media (max-width: 800px) {
+  .hero,
+  .contact,
+  .about-boxes {
+    flex-direction: column;
+  }
+
+  .hero {
+    padding: 50px 5%;
+  }
+
+  .hero-text h1 {
+    font-size: 38px;
+  }
+
+  .navbar nav a {
+    margin-left: 14px;
+  }
+}

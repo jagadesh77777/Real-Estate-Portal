@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Asset Abode</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a class="logo" href="#home"><span class="Asset">Asset</span> <span class="Abode">Abode</span></a>
+    <nav>
+      <a href="#properties">Properties</a>
+      <a href="#about">Why us</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <h1>A home you can picture yourself in.</h1>
+      <p>Browse verified apartments, villas and plots, and talk to an agent the same day.</p>
+    </div>
+
+    <form class="search-box" action="#properties">
+      <h2>Search properties</h2>
+
+      <label>Location</label>
+      <input type="text" placeholder="Locality or landmark">
+
+      <label>Property type</label>
+      <select>
+        <option>Apartment</option>
+        <option>Independent house</option>
+        <option>Villa</option>
+        <option>Plot</option>
+      </select>
+
+      <label>Budget</label>
+      <select>
+        <option>Any budget</option>
+        <option>Under ₹50 lakh</option>
+        <option>₹50 lakh - ₹1 crore</option>
+        <option>Above ₹1 crore</option>
+      </select>
+
+      <button type="submit">Search properties</button>
+    </form>
+  </section>
+
+  <section class="properties" id="properties">
+    <h2>Featured properties</h2>
+
+    <div class="card-container">
+
+      <div class="card">
+        <div class="photo">
+          <img src="images/LVR.webp" alt="Lakeview Residency apartment towers at dusk">
+          <span class="tag">For sale</span>
+        </div>
+        <div class="details">
+          <h3>Lakeview Residency, 3 BHK</h3>
+          <p class="place">Green Park Enclave</p>
+          <p>3 beds | 2 baths | 1,450 sq ft</p>
+          <p class="price">₹82,00,000</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="photo">
+          <img src="images/Maple court.jpg" alt="Living room and dining area in Maple Court">
+          <span class="tag rent">For rent</span>
+        </div>
+        <div class="details">
+          <h3>Maple Court, 2 BHK</h3>
+          <p class="place">Station Road</p>
+          <p>2 beds | 2 baths | 1,050 sq ft</p>
+          <p class="price">₹22,000 <small>/ month</small></p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="photo">
+          <img src="images/Sunrise Villa.jpg" alt="Front view of Sunrise Villa">
+          <span class="tag">For sale</span>
+        </div>
+        <div class="details">
+          <h3>Sunrise Villa, 4 BHK</h3>
+          <p class="place">Orchard Hills</p>
+          <p>4 beds | 4 baths | 3,200 sq ft</p>
+          <p class="price">₹2,15,00,000</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="photo">
+          <img src="images/skyline.webp" alt="Bedroom in Skyline Studio">
+          <span class="tag rent">For rent</span>
+        </div>
+        <div class="details">
+          <h3>Skyline Studio, 1 BHK</h3>
+          <p class="place">Tech Park Avenue</p>
+          <p>1 bed | 1 bath | 620 sq ft</p>
+          <p class="price">₹14,500 <small>/ month</small></p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="photo">
+          <img src="images/Garden plot.webp" alt="Garden plot with paved road and trees">
+          <span class="tag">For sale</span>
+        </div>
+        <div class="details">
+          <h3>Garden Plot, 200 sq yd</h3>
+          <p class="place">Riverside Layout</p>
+          <p>East facing | Gated community</p>
+          <p class="price">₹48,00,000</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="photo">
+          <img src="images/palm heights.webp" alt="Palm Heights twin towers">
+          <span class="tag rent">For rent</span>
+        </div>
+        <div class="details">
+          <h3>Palm Heights, 3 BHK</h3>
+          <p class="place">University Road</p>
+          <p>3 beds | 3 baths | 1,600 sq ft</p>
+          <p class="price">₹35,000 <small>/ month</small></p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <h2>Why buyers and tenants use Asset Abode</h2>
+    <div class="about-boxes">
+      <div>
+        <h3>Every listing is verified</h3>
+        <p>Our team visits each property and checks the ownership papers before it goes live.</p>
+      </div>
+      <div>
+        <h3>Prices you can compare</h3>
+        <p>See the asking price next to the area average, so you know if a deal is fair.</p>
+      </div>
+      <div>
+        <h3>Help from start to finish</h3>
+        <p>An agent arranges visits, handles the paperwork and stays with you until you get the keys.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="contact-text">
+      <h2>Talk to an agent</h2>
+      <p>Tell us what you are looking for. We reply within one working day.</p>
+    </div>
+
+    <form class="contact-form" action="#">
+      <label>Full name</label>
+      <input type="text" required>
+
+      <label>Phone number</label>
+      <input type="tel" required>
+
+      <label>What are you looking for?</label>
+      <textarea rows="4" placeholder="e.g. 2 BHK for rent near the metro, budget ₹20,000"></textarea>
+
+      <button type="submit">Send enquiry</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Asset Abode</p>
+  </footer>
+
+</body>
+</html>
